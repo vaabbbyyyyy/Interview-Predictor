@@ -1,0 +1,12 @@
+# Core ML / data
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.4
+xgboost>=2.0        # optional — code falls back to Gradient Boosting if unavailable
+
+# Flask web app (app.py)
+Flask==3.1.3
+
+# Streamlit web app (streamlit_app.py + pages/)
+streamlit>=1.36
+plotly>=5.22
